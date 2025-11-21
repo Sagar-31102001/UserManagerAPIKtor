@@ -1,0 +1,23 @@
+<configuration>
+
+    <!-- Console Log Format -->
+    <appender name="STDOUT" class="ch.qos.logback.core.ConsoleAppender">
+        <encoder>
+            <pattern>
+                [%date{yyyy-MM-dd HH:mm:ss}] [%level] [%logger{36}] - %msg%n
+            </pattern>
+        </encoder>
+    </appender>
+
+    <!-- Application Logs -->
+    <logger name="com.example" level="DEBUG" />
+
+    <!-- Ktor internal logs -->
+    <logger name="io.ktor" level="INFO" />
+
+    <!-- Root logger -->
+    <root level="INFO">
+        <appender-ref ref="STDOUT" />
+    </root>
+
+</configuration>
